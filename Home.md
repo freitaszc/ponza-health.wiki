@@ -31,18 +31,6 @@ The repository is organized around several connected applications and services:
 | `emailScraping` | School outreach and contact discovery tooling |
 | `form_templates` | Typeform templates and form generation assets |
 
-## Common Workflows
-
-Start here when learning or documenting a workflow:
-
-- Creating or updating a school event website
-- Collecting logistics, sapling, sponsor, volunteer, and order information
-- Managing event progress from the school dashboard
-- Sending reminders and transactional communications
-- Processing photo submissions and certificates after an event
-- Reviewing outreach records and school contacts
-- Updating Supabase schema, functions, or webhook behavior
-
 ## For Contributors
 
 Before changing production workflows, check the relevant frontend, backend, Supabase function, and automation paths together. Many Tree-Plenish features cross application boundaries, so a change in one place can affect forms, dashboards, event websites, emails, or admin operations.
