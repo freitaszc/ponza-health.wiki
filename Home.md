@@ -43,41 +43,6 @@ Start here when learning or documenting a workflow:
 - Reviewing outreach records and school contacts
 - Updating Supabase schema, functions, or webhook behavior
 
-## Key Data Flow
-
-Most Tree-Plenish workflows follow this pattern:
-
-1. A school or organizer submits information through a form.
-2. Webhooks and backend services validate and normalize the submission.
-3. Supabase stores school, event, sapling, organizer, sponsor, volunteer, and order data.
-4. Frontend apps read that data to power event websites, dashboards, and admin views.
-5. Automations send follow-up emails, reminders, certificates, and operational updates.
-
-## Documentation Standards
-
-When adding wiki pages, keep them practical and easy to maintain:
-
-- Start with the user or maintainer goal the page supports.
-- Link to relevant code paths, forms, tables, or scripts.
-- Document required environment variables and external services.
-- Include known edge cases and failure modes.
-- Keep step-by-step workflows current when product behavior changes.
-
-## Suggested Wiki Pages
-
-These pages are useful next additions:
-
-- `Event Website Guide`
-- `School Dashboard Guide`
-- `Admin Dashboard Guide`
-- `Supabase Data Model`
-- `Typeform Webhook Guide`
-- `Email Automation Guide`
-- `Outreach Workflow`
-- `Deployment Guide`
-- `Testing Guide`
-- `Troubleshooting`
-
 ## For Contributors
 
 Before changing production workflows, check the relevant frontend, backend, Supabase function, and automation paths together. Many Tree-Plenish features cross application boundaries, so a change in one place can affect forms, dashboards, event websites, emails, or admin operations.
