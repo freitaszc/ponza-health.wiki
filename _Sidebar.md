@@ -1,4 +1,4 @@
-**Wiki**
+# **Wiki**
 
 [Home](https://github.com/freitaszc/ponza-health/wiki)
 
